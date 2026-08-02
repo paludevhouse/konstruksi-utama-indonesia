@@ -389,6 +389,10 @@ a { color: inherit; text-decoration: none; }
 }
 .client:hover { padding-left: 1rem; color: var(--red); }
 .client__no { font-size: .85rem; color: var(--red); font-weight: 700; }
+.clients__intro {
+  max-width: 68ch; margin: -1rem 0 2rem; color: #c2cad8;
+  font-size: 1.05rem; line-height: 1.7;
+}
 
 /* ---------- CTA ---------- */
 .section--cta { background: var(--dark-2); color: #fff; overflow: hidden; }
@@ -495,6 +499,11 @@ a.cta__contact:hover { background: rgba(29,58,138,.12); border-color: var(--red)
   transform: translateY(-4px);
   box-shadow: 0 16px 34px -16px rgba(0,0,0,.55);
 }
+.client-logo--transparent .client-logo__chip {
+  background: transparent; padding: 8px; box-shadow: none;
+}
+.client-logo--transparent.client-logo--wide .client-logo__chip { max-width: 360px; }
+.client-logo--transparent:hover .client-logo__chip { box-shadow: none; }
 .client-logo img {
   max-width: 100%; max-height: 100%; width: auto; height: auto;
   object-fit: contain;
@@ -556,6 +565,8 @@ a.cta__contact:hover { background: rgba(29,58,138,.12); border-color: var(--red)
 
 @media (max-width: 760px) {
   .client-logos { grid-template-columns: repeat(2, 1fr); }
+  .client-logo--transparent.client-logo--wide { grid-column: span 1; }
+  .client-logo--transparent.client-logo--wide .client-logo__chip { max-width: 210px; }
   /* keep label collapsed on mobile — icon-only FAB */
   .wa-fab:hover { gap: 0; padding-right: 14px; }
   .wa-fab:hover .wa-fab__label { max-width: 0; opacity: 0; }
