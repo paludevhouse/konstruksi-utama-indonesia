@@ -499,8 +499,6 @@ a.cta__contact:hover { background: rgba(29,58,138,.12); border-color: var(--red)
   transform: translateY(-4px);
   box-shadow: 0 16px 34px -16px rgba(0,0,0,.55);
 }
-  background: transparent; padding: 8px; box-shadow: none;
-}
 .client-logo img {
   max-width: 100%; max-height: 100%; width: auto; height: auto;
   object-fit: contain;
