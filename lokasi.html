@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
   <!-- ============ SEO ============ -->
-  <title>Lokasi &amp; Profil Bisnis — PT. Konstruksi Utama Indonesia (KUI) Surabaya</title>
-  <meta name="description" content="Informasi resmi lokasi dan profil bisnis PT. Konstruksi Utama Indonesia (KUI): kontraktor Surabaya di Ruko Grand Harvest FB03. Nama, alamat, telepon, jam operasional, dan peta lokasi." />
+  <title>Lokasi Kontraktor Surabaya — PT. Konstruksi Utama Indonesia (KUI)</title>
+  <meta name="description" content="Alamat resmi PT. Konstruksi Utama Indonesia (KUI), vendor kontraktor Surabaya di Ruko Grand Harvest FB03: telepon/WhatsApp, email, jam operasional, dan peta." />
   <meta name="robots" content="index, follow, max-image-preview:large" />
   <link rel="canonical" href="https://www.konstruksiutamaindonesia.com/lokasi" />
   <link rel="alternate" hreflang="id-ID" href="https://www.konstruksiutamaindonesia.com/lokasi" />
@@ -59,8 +59,13 @@
     "url": "https://www.konstruksiutamaindonesia.com/",
     "logo": "https://www.konstruksiutamaindonesia.com/assets/kui-logo.webp",
     "image": "https://www.konstruksiutamaindonesia.com/assets/og-image.jpg?v=3",
-    "description": "Kontraktor Surabaya terpercaya. PT. Konstruksi Utama Indonesia (KUI) menyediakan jasa konstruksi sipil, konstruksi baja, cut & fill, dan infrastruktur.",
+    "description": "Kontraktor dan vendor konstruksi di Surabaya. PT. Konstruksi Utama Indonesia (KUI) menyediakan jasa konstruksi sipil, konstruksi baja & gudang, cut & fill, dan infrastruktur.",
     "telephone": "+6281288858557",
+    "contactPoint": [
+      { "@type": "ContactPoint", "telephone": "+6281288858557", "contactType": "customer service", "areaServed": "ID", "availableLanguage": ["id", "en"] },
+      { "@type": "ContactPoint", "telephone": "+6281555613619", "contactType": "customer service", "areaServed": "ID", "availableLanguage": ["id", "en"] },
+      { "@type": "ContactPoint", "telephone": "+6281229563578", "contactType": "customer service", "areaServed": "ID", "availableLanguage": ["id", "en"] }
+    ],
     "email": "konstruksiutamaindonesia@gmail.com",
     "foundingDate": "2022-07-16",
     "address": {
@@ -145,6 +150,14 @@
           <span class="cta__contact-label">Telepon / WhatsApp</span>
           <span class="cta__contact-val">+62 812-8885-8557</span>
         </a>
+        <a class="cta__contact" href="https://wa.me/6281555613619?text=Halo%20KUI%2C%20saya%20ingin%20konsultasi%20proyek%20konstruksi." target="_blank" rel="noopener">
+          <span class="cta__contact-label">Telepon / WhatsApp</span>
+          <span class="cta__contact-val">+62 815-5561-3619</span>
+        </a>
+        <a class="cta__contact" href="https://wa.me/6281229563578?text=Halo%20KUI%2C%20saya%20ingin%20konsultasi%20proyek%20konstruksi." target="_blank" rel="noopener">
+          <span class="cta__contact-label">Telepon / WhatsApp</span>
+          <span class="cta__contact-val">+62 812-2956-3578</span>
+        </a>
         <a class="cta__contact" href="mailto:konstruksiutamaindonesia@gmail.com">
           <span class="cta__contact-label">Email</span>
           <span class="cta__contact-val">konstruksiutamaindonesia@gmail.com</span>
@@ -191,7 +204,15 @@
   </footer>
 
   <!-- ============ WHATSAPP FAB ============ -->
-  <a class="wa-fab" href="https://wa.me/6281288858557?text=Halo%20KUI%2C%20saya%20ingin%20konsultasi%20proyek%20konstruksi." target="_blank" rel="noopener" aria-label="Hubungi kami via WhatsApp">
+  <div class="wa-menu" id="waMenu" role="dialog" aria-label="Pilih nomor WhatsApp KUI" hidden>
+    <p class="wa-menu__title">Chat dengan tim KUI</p>
+    <ul>
+      <li><a href="https://wa.me/6281288858557?text=Halo%20KUI%2C%20saya%20ingin%20konsultasi%20proyek%20konstruksi." target="_blank" rel="noopener"><span class="wa-menu__label">Admin 1</span><span class="wa-menu__num">+62 812-8885-8557</span></a></li>
+      <li><a href="https://wa.me/6281555613619?text=Halo%20KUI%2C%20saya%20ingin%20konsultasi%20proyek%20konstruksi." target="_blank" rel="noopener"><span class="wa-menu__label">Admin 2</span><span class="wa-menu__num">+62 815-5561-3619</span></a></li>
+      <li><a href="https://wa.me/6281229563578?text=Halo%20KUI%2C%20saya%20ingin%20konsultasi%20proyek%20konstruksi." target="_blank" rel="noopener"><span class="wa-menu__label">Admin 3</span><span class="wa-menu__num">+62 812-2956-3578</span></a></li>
+    </ul>
+  </div>
+  <a class="wa-fab" id="waFab" href="https://wa.me/6281288858557?text=Halo%20KUI%2C%20saya%20ingin%20konsultasi%20proyek%20konstruksi." target="_blank" rel="noopener" aria-label="Hubungi kami via WhatsApp" aria-controls="waMenu" aria-expanded="false">
     <svg class="wa-fab__icon" viewBox="0 0 32 32" aria-hidden="true">
       <path d="M16 3C9.4 3 4 8.4 4 15c0 2.1.6 4.1 1.6 5.9L4 29l8.3-1.6c1.7.9 3.7 1.4 5.7 1.4 6.6 0 12-5.4 12-12S22.6 3 16 3zm0 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-4.9 1 1-4.8-.2-.4c-1-1.6-1.5-3.4-1.5-5.2C5 9.5 9.9 4.6 16 4.6S27 9.5 27 15.6 22.1 24.8 16 24.8zm6.1-7.2c-.3-.2-2-1-2.3-1.1-.3-.1-.5-.2-.8.2-.2.3-.9 1.1-1.1 1.3-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.7-1.7-1-.9-1.7-2-1.9-2.3-.2-.3 0-.5.1-.7.1-.1.3-.4.5-.6.2-.2.2-.3.3-.6.1-.2 0-.4 0-.6-.1-.2-.8-1.9-1.1-2.6-.3-.7-.6-.6-.8-.6h-.7c-.2 0-.6.1-.9.4-.3.3-1.2 1.2-1.2 2.9 0 1.7 1.2 3.3 1.4 3.6.2.2 2.5 3.8 6 5.3.8.4 1.5.6 2 .7.8.3 1.6.2 2.2.1.7-.1 2-.8 2.3-1.6.3-.8.3-1.5.2-1.6-.1-.2-.3-.3-.6-.4z"/>
     </svg>

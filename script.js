@@ -44,3 +44,26 @@ if ('IntersectionObserver' in window) {
 } else {
   reveals.forEach((el) => el.classList.add('in'));
 }
+
+// WhatsApp FAB: open a picker with all team numbers.
+// Without JS the FAB stays a direct link to the main number.
+const waFab = document.getElementById('waFab');
+const waMenu = document.getElementById('waMenu');
+if (waFab && waMenu) {
+  const setOpen = (open) => {
+    waMenu.hidden = !open;
+    waFab.setAttribute('aria-expanded', String(open));
+    if (open) waMenu.querySelector('a')?.focus();
+  };
+  waFab.addEventListener('click', (e) => {
+    e.preventDefault();
+    setOpen(waMenu.hidden);
+  });
+  document.addEventListener('click', (e) => {
+    if (!waMenu.hidden && !waMenu.contains(e.target) && !waFab.contains(e.target)) setOpen(false);
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && !waMenu.hidden) { setOpen(false); waFab.focus(); }
+  });
+  waMenu.addEventListener('click', (e) => { if (e.target.closest('a')) setOpen(false); });
+}

@@ -1,0 +1,45 @@
+name: SEO refresh
+
+# Keeps sitemap <lastmod> equal to the real last-change date of each page and
+# tells IndexNow engines (Bing, Yandex, ...) about it. Google reads the sitemap.
+on:
+  push:
+    branches: [main]
+    paths: ["index.html", "lokasi.html", "styles.css", "script.js", "llms.txt"]
+  schedule:
+    - cron: "0 1 * * 1" # Mondays 08:00 WIB
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: seo-refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Update sitemap lastmod
+        run: python3 scripts/seo_refresh.py
+      - name: Commit sitemap if changed
+        run: |
+          if git diff --quiet sitemap.xml; then
+            echo "sitemap unchanged"
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -am "chore(seo): refresh sitemap lastmod"
+            git push
+          fi
+      - name: Wait for Vercel deploy, then notify IndexNow
+        run: |
+          sleep 90
+          python3 scripts/seo_refresh.py --ping
